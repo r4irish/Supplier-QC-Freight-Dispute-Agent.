@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="assets/file_00000000d0dc8208ac0217e98c3ed21f.png" width="100%" alt="Supplier QC & Freight Dispute Agent">
+</p>
+
 # Supplier QC & Freight Dispute Agent
 
 **An AI agent that uses long-term memory to help procurement teams investigate recurring supplier-quality and freight-dispute incidents.**
