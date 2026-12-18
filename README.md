@@ -110,7 +110,11 @@ Use synthetic data in public demos. Do not upload real supplier contracts, invoi
 
 ## Team
 
-Add the participating team members and their roles here.
+Lavanya VR
+Beiodev
+Manoharan 
+Rishikeshwaran Ramesh 
+
 
 ## Acknowledgement
 
